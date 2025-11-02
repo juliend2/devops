@@ -1,0 +1,41 @@
+# === TERRAFORM GENERAL ===
+*.tfstate
+*.tfstate.*
+terraform.tfstate*
+terraform.tfvars     # Local variable overrides (may contain secrets)
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Local crash logs
+crash.log
+crash.*.log
+
+# Local configuration files
+.terraformrc
+terraform.rc
+
+# === TERRAFORM WORKSPACE & CACHE ===
+.terraform/
+.terraform.lock.hcl  # Optionally commit this (see note below)
+
+# === SENSITIVE FILES ===
+# Any variables file containing real secrets
+*.secret.tfvars
+*.auto.tfvars         # Optional: ignore if it contains secrets
+secrets.auto.tfvars
+
+# === PROVIDER-SPECIFIC ARTIFACTS ===
+# GCP credentials (VERY important)
+*.json
+
+# === OS / EDITOR NOISE ===
+.DS_Store
+Thumbs.db
+.parcel-cache/
+.vscode/
+.idea/
+*.swp
+*.bak
+*.tmp
